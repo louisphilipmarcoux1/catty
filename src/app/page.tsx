@@ -16,7 +16,6 @@ import { useWebLLM } from "@/providers/web-llm-provider";
 
 export default function Home() {
   const [open, setOpen] = useState(false);
-  const [progress, setProgress] = useState("Not yet loaded");
   const [chatId, setChatId] = useState<string>("");
   const [loadingSubmit, setLoadingSubmit] = useState(false);
 
